@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kii-pink: rgb(169, 97, 255);
+  --color-kii-blue: rgb(125, 209, 248);
+}
+
+@utility font-inter {
+  font-family: "Inter", sans-serif;
+}
+
+@utility bg-kii-gradient {
+  background: linear-gradient(to right, rgb(169, 97, 255), rgb(125, 209, 248));
+}
+
+@utility bg-kii-gradient-shadow {
+  box-shadow:
+    -1px -1px 6px 0px rgba(169, 97, 255, 0.55),
+    1px 1px 6px 0px rgba(125, 209, 248, 0.55);
+}
+
+@utility border-shadow {
+  box-shadow:
+    -1px -1px 0.5px 0px rgba(255, 255, 255, 0.25),
+    1px 1px 0.5px 0px rgba(255, 255, 255, 0.25);
+}
